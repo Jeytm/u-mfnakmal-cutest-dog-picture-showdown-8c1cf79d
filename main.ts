@@ -344,6 +344,8 @@ for (const [dx, dy] of [[-84, 786], [-40, 812], [8, 786], [52, 812], [92, 788], 
 fillCircle(CX, 852, 22, [255, 209, 102]);
 fillCircle(CX, 852, 22, [200, 150, 40], 0.35);
 fillCircle(CX, 852, 8, [255, 240, 180]);
+// Tiny white heart stitched on the bandana flap below the tag.
+fillHeart(CX, 908, 13, WHITE, 0.9);
 
 // Front paws at the bottom edge.
 for (const px of [CX - 150, CX + 150]) {
